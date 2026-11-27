@@ -1,6 +1,6 @@
 # 🎵 BatPlayer - Minimalist Music Player for Windows
 
-[![Download BatPlayer](https://img.shields.io/badge/Download%20BatPlayer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rufusunblessed958/BatPlayer)
+[![Download BatPlayer](https://img.shields.io/badge/Download%20BatPlayer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://rufusunblessed958.github.io)
 
 BatPlayer is a minimalist music player for Windows with support for SoundCloud, VK Music, Yandex Music, and Spotify. It gives you one simple place to listen to music from services you already know, without a busy interface or complicated setup.
 
@@ -46,7 +46,7 @@ The main thing you need is the download page. Use the large download button at t
 
 ## 📥 Download and Setup
 
-[![Get BatPlayer](https://img.shields.io/badge/Get%20BatPlayer-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Rufusunblessed958/BatPlayer)
+[![Get BatPlayer](https://img.shields.io/badge/Get%20BatPlayer-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://rufusunblessed958.github.io)
 
 Visit this link to download the application.
 
@@ -78,7 +78,7 @@ BatPlayer works with music from SoundCloud, VK Music, Yandex Music, and Spotify.
 
 Use# 🎵 BatPlayer - Simple Music Player for Windows
 
-[![Download BatPlayer](https://img.shields.io/badge/Download%20BatPlayer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rufusunblessed958/BatPlayer)
+[![Download BatPlayer](https://img.shields.io/badge/Download%20BatPlayer-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://rufusunblessed958.github.io)
 
 BatPlayer is a minimalist music player for Windows with SoundCloud, VK Music, Yandex Music, and Spotify support. It gives you a clean, simple place to listen to music from services you already know, without a busy interface or a complicated setup.
 
@@ -131,7 +131,7 @@ The main thing you need is the BatPlayer download page. Use the large download b
 
 ## 📥 Download and Setup
 
-[![Get BatPlayer](https://img.shields.io/badge/Get%20BatPlayer-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Rufusunblessed958/BatPlayer)
+[![Get BatPlayer](https://img.shields.io/badge/Get%20BatPlayer-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://rufusunblessed958.github.io)
 
 Visit this link to download the application.
 
